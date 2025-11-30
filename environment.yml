@@ -1,0 +1,37 @@
+name: bt-cd
+channels:
+- pytorch
+- nvidia
+- conda-forge
+dependencies:
+- python=3.11
+- ipykernel
+- pytorch
+- pytorch-cuda=11.8
+- numpy
+- matplotlib
+- scipy
+- termcolor
+- tqdm
+- datasets
+- transformers<4.48
+- accelerate
+- podman
+- pip
+- pip:
+  - tree-sitter < 0.22
+  - cachetools
+  - types-cachetools
+  - stream-zip
+  - stream-unzip
+  - python-dotenv
+  - protobuf
+  - blobfile
+  - sentencepiece
+  - transformers-cfg
+  - frozendict
+  - fire
+  - interegular
+  - langchain
+  - langchain-openai
+  - stopit
