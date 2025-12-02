@@ -1,6 +1,8 @@
 # AdapTrack
 
-This is a replication package for the paper "AdapTrack: Constrained Decoding without Distorting LLM's Output Intent".
+This is the code and supplementary material for the paper "AdapTrack: Constrained Decoding without Distorting LLM's Output Intent".
+The supplementary material is available at `supp.pdf`.
+Other parts of this README discusses how to reproduce the results of the paper.
 
 ## Requirements
 
